@@ -40,7 +40,7 @@ Only one of the the following features is required to achieve an outstanding app
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Activity Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App01/Untitled%20Diagram.drawio.png)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App01/image_2022-02-23_092549.png)
 
 ## Required Screen Shots
 ### Screen Shot 1 

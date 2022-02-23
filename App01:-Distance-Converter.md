@@ -63,24 +63,24 @@ For the advanced features there should be 6 unit tests and the screen shot below
 ### Valid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Miles to Feet | miles = 2.0 | 10560 |  | |
-| 02 | Feet to Miles | feet = 10560 | 2.0 |  | |
-| 03 | Miles to Metres | metres = 2.0 | 3218.69 |  | |
-| 04 | Metres to Miles | metres = 3218.69 | 2.0 |  | |
-| 05 | Metres to Feet | metres = 2.0 | 6.56168 |  | |
-| 06 | Feet to Metres | feet = 6.56168 | 2.0 |  | |
+| 01 | Miles to Feet | miles = 2.0 | 10560 |✅  | |
+| 02 | Feet to Miles | feet = 10560 | 2.0 | ✅ | |
+| 03 | Miles to Metres | metres = 2.0 | 3218.69 |✅  | |
+| 04 | Metres to Miles | metres = 3218.69 | 2.0 |✅  | |
+| 05 | Metres to Feet | metres = 2.0 | 6.56168 | ✅ | |
+| 06 | Feet to Metres | feet = 6.56168 | 2.0 |✅  | |
 
 ### Invalid Black Box
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Invalid distance | miles = 1.0m | Error Message & repeat|  | |
-| 02 | Invalid distance | miles = -50 | Error Message & repeat |  | |
-| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |  | |
+| 01 | Invalid distance | miles = 1.0m | Error Message & repeat| ❌ | |
+| 02 | Invalid distance | miles = -50 | Error Message & repeat |❌  | |
+| 03 | Invalid unit choice | choice = 55 | Error Message & & repeat |✅  | |
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. The application is too basic.
+2. It could be improved by adding more measurement units.
+3. There are already too many applications like this on the internet.
+4. It could be added a better console style.
+5. I added a while loop in the "_the choice_" method but unfortunately is not correctly working.

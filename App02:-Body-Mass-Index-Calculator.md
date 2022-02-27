@@ -67,7 +67,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 
 
 ## Evaluation
-*The student should add five limitations or useful extensions that could be added to the application*
 1. The app is already worldwide. There are lots of websites with the same results.
 2. I encountered an impediment when trying to create the web application for it.
 3. It could be added a method to calculate the BMI including Fat percentage.

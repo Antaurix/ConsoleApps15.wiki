@@ -53,9 +53,7 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    
 
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Input.jpg" width="400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Menu.jpg" width=400" />    
-<img src="https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Web_BMI_Output.jpg" width=400" />     
+![web](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/web%20screen%201.png | width=250)    
     
 ### BMI Chart Used
 

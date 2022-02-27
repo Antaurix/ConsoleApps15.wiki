@@ -46,15 +46,9 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/BMI.png)
 ## Testing
 ### Console Screen Shots
-*The student should add one or more example screen shot(s) here which shows the application from start to finish*
-1. Starting the Application
-2. Inputting values
-3. Outputting results
-4. Displaying a message to BAME groups    
-
-*Please replace this example console screen shot*    
-
-![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
+![screenshot 1](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/1.png)
+![screenshot 2](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/1.png)
+![screenshot 3](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/1.png)
 
 ### Web Screen Shots 
 *Please replace or remove these web example screen shots*    

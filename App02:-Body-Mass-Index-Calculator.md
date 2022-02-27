@@ -51,7 +51,6 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ![screenshot 3](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/3.png)
 
 ### Web Screen Shots 
-*Please replace or remove these web example screen shots*    
 
 ![web](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App02/Images/web%20screen%201.png)    
     
@@ -65,13 +64,10 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 | 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
 | 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
 
-*The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
-*Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
+
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. The app is already worldwide. There are lots of websites with the same results.
+2. I encountered an impediment when trying to create the web application for it.
+3. It could be added a method to calculate the BMI including Fat percentage.

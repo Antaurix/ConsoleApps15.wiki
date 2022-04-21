@@ -31,18 +31,18 @@ The first version of this application will allow a tutor to enter a single mark 
 ## Testing
 
 ### Console Screen Shot
-*Screen shots to be inserted by the student, should include examples of each of the 3 output methods using a unique list of student names*
 
 ![testing 1](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App03/Images/1-app03%20testing..png)
 ![testing 2](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App03/Images/2-app03%20testing.png)
 ![testing 3](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App03/Images/3-app03-testing.png)
 
 ### Results of Unit Testing
-*Unit testing screen shot to be inserted by the student*
+All the options of the application are runing acordingly ✅
+
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. As an improvement we could add a number of students and their name strainght in the console instead of a specific list that needs to be modified all the time.
+2. The application could be connected to an external database of a school with a list of students.
+3. The app was already created and is used in different bussineses.
+4. You can only run the application on command prompt or web with htmlcss extentions from visual studio.
+5. For the moment the app can't be incorporated on a wordpress or classic html coding based website.

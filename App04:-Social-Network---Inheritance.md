@@ -28,8 +28,13 @@ The user can:-
 ![Class Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagram/app04-consoleapp-classdiagram.png)
 
 ###  Testing
-
-
+1. ![Testing 1.](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-1.png)
+2. ![Testing 2](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-2.png)
+3. ![testing 3](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-3.png)
+4. ![Testing 4](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-4.png)
+5. ![testing 5](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-5.png)
+6. ![testing 6](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-6.png)
+7. ![testing 7](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-7.png)
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*

@@ -38,8 +38,10 @@ The user can:-
 
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. As an improvement we could add a global author for both "Posting Messages" & "Posting Images" instead of manually
+entering it every time.
+2. As usability the idea is already used by most of the websites on the internet already. Each forum blog etc. has already
+a posting section.
+3. Wasn't able to finish all the menu choices, therefore there are limited improvements and limitations I am able to specify.
+4. The application is complicated to implement in websites with HTML/CSS coding language.
+5. It requires too many libraries and linked addons to run.

@@ -25,9 +25,8 @@ The user can:-
 ### UML: Use Case Diagram (16 marks)
 ![Case diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-class-diagram.drawio.png)
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
-## Testing (18 marks)
+![Class Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagram/app04-consoleapp-classdiagram.png)
+
 *Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
 ### Black Box Testing
 *NONE*

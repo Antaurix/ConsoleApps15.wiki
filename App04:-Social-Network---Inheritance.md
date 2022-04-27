@@ -37,7 +37,7 @@ The user can:-
 7. ![testing 7](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Images/app04-7.png)
 
 ## Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
+
 1. As an improvement we could add a global author for both "Posting Messages" & "Posting Images" instead of manually
 entering it every time.
 2. As usability the idea is already used by most of the websites on the internet already. Each forum blog etc. has already

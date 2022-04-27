@@ -27,9 +27,10 @@ The user can:-
 ### UML: Class Diagram (14 marks)
 ![Class Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/ConsoleAppProject/App04/Diagram/app04-consoleapp-classdiagram.png)
 
-*Just add Screen Shots that cover all of the  Tests listed under Testing (9 tests) use as few screen shots as possible*
-### Black Box Testing
-*NONE*
+###  Testing
+
+
+
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation

@@ -35,13 +35,12 @@ The game must contain the following basic general features
 12. The game contains music
 
 # Game Use Case Diagram (20 Marks)
-*This must include all the proposed features, your tutor must mark it in week 11 before coding starts*
+![Case diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Diagrams/MonogameCaseDiagram1.drawio.png)
 # Use Case Descriptions (20 Marks)
-*This must be created before coding starts and you tutor should mark it before you start coding in week 11*
+![Description Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Diagrams/MonogameDescriptionDiagram.drawio.png)
 # Game Class Diagram (10 marks)
-*Game Class and Controllers: This must be reverse engineered after coding is completed*
-# Game Class Diagram (10 marks)
-*Sprites Inheritance: This must be reverse engineered after coding is completed*
+![Game Class Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Diagrams/MonogameDescriptionDiagram.drawio.png)
+
 # Game Testing
 ## Example Finished Game
 ![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)

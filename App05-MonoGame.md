@@ -42,10 +42,14 @@ The game must contain the following basic general features
 ![Game Class Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Diagrams/MonogameClassDiagram.png)
 
 # Game Testing
-## Example Finished Game
-![Andrei's 3rd Game](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App05Template.JPG)
+
 ## Screen Shots (16 Marks)
-*At least 4 screen shots Game start, middle and ending (win and lose)*
+![Start](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Images/monogame-starting.png)
+
+![Midle](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Images/Monogame%20middle.png)
+
+![End](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Images/Monogame%20end.png)
+
 ## Game Walkthrough (46 Marks awarded in Testing)
 *A live demonstration or video of winning the game*
 *An live demonstration or video example of loosing the game*

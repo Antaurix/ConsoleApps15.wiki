@@ -36,8 +36,8 @@ The game must contain the following basic general features
 ![End](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Images/Monogame%20end.png)
 
 ## Game Walkthrough (46 Marks awarded in Testing)
-*A live demonstration or video of winning the game*
-*An live demonstration or video example of loosing the game*
+[![IMAGE ALT TEXT](http://img.youtube.com/vi/X98LHm-SAOk/0.jpg)](https://youtu.be/X98LHm-SAOk "Video Title")
+
 # Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Improvement, Extension or limitation

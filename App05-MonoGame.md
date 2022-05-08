@@ -39,7 +39,7 @@ The game must contain the following basic general features
 # Use Case Descriptions (20 Marks)
 ![Description Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Diagrams/MonogameDescriptionDiagram.drawio.png)
 # Game Class Diagram (10 marks)
-![Game Class Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Diagrams/MonogameDescriptionDiagram.drawio.png)
+![Game Class Diagram](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Diagrams/MonogameClassDiagram.png)
 
 # Game Testing
 ## Example Finished Game

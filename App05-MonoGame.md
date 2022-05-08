@@ -35,13 +35,13 @@ The game must contain the following basic general features
 
 ![End](https://github.com/Antaurix/ConsoleApps15/blob/master/SpaceShip%20Monogame/Images/Monogame%20end.png)
 
-## Game Walkthrough (46 Marks awarded in Testing)
+## Game Walkthrough - Click the image to see the video !!!
 [![IMAGE ALT TEXT](http://img.youtube.com/vi/X98LHm-SAOk/0.jpg)](https://youtu.be/X98LHm-SAOk "Video Title")
 
 # Evaluation (20 Marks)
-*The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+
+1. When passing out of the console border the spaceship disapear. I tried to set limits on where the spaceship could go, but unfortunately, it didn't work accordingly.
+2. When i was setting the game resolution, it seemed like the with and height from the code doesn't match my monitor resolution,resulting in the wrong spawnage of asteroids and the wrong console width and height.
+3. The game could be improved if it will be added the possibility to shot the meteors with projectiles.
+4. Adding some background music it will count as a new improvement.
+5. Adding lives for the player.
